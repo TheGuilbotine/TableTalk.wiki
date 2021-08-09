@@ -38,9 +38,9 @@
 |  description |             text              |   not null   |
 |  price_range |            integer            |   not null   |
 |  cuisine_id  |            integer            |  not null,FK |
-* addressId references Addresses
-* userId references Users
-* categoryId references Categories
+* address_id references Addresses
+* user_id references Users
+* cuisine_id references Cuisines
 
 # Addresses
 | Column Name  |           Data Type           |    Details   |
