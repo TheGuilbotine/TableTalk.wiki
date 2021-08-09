@@ -1,0 +1,73 @@
+# Users
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| email           | string     | not null     |
+| username        | string     | not null     |
+| hashedPassword  | string     | not null     |
+* username : Unique : true
+* email : Unique : true 
+
+# Lodgings
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|     name     |            string             |   not null   |
+|   addressId  |            integer            |  not null,FK |
+|    userId    |            integer            |  not null,FK |
+|  description |             text              |   not null   |
+|    price     |            decimal            |   not null   |
+|  categoryId  |            integer            |  not null,FK |
+|  breakfast   |            boolean            |   not null   |
+|     pool     |            boolean            |   not null   |
+|     wifi     |            boolean            |   not null   |
+* addressId references Addresses
+* userId references Users
+* categoryId references Categories
+
+# Addresses
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|addressLineOne|            string             |   not null   |
+|addressLineTwo|            string             |              |
+|    city      |            string             |   not null   |
+|    state     |            string             |   not null   |
+|  postalCode  |            integer            |   not null   |
+|    country   |            string             |   not null   |
+
+# Bookings
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|    userId    |            integer            |  not null,FK |
+|   lodgingId  |            integer            |  not null,FK |
+|   dateStart  |            integer            |  not null    |
+|    dateEnd   |            integer            |  not null    |
+* userId references Users
+* lodgingId references Lodgings
+
+# Categories
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|     type     |            string             |  not null    |
+
+# Images
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|    imgUrl    |             text              |  not null    |
+|   lodgingId  |            integer            |  not null,FK |
+* lodgingId references Lodgings
+
+# Reviews
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|    userId    |            integer            |  not null.FK |
+|   lodgingId  |            integer            |  not null.FK |
+|    rating    |            integer            |  not null    |
+|   comment    |            string             |  not null    |
+* userId references Users
+* lodgingId references Lodgings
