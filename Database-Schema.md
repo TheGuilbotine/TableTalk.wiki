@@ -8,7 +8,7 @@
 * customer_name : Unique : true
 * email : Unique : true 
 
-# Users (Restaurant Owners/Managers)
+# Users (Restaurant Owners / Managers)
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
