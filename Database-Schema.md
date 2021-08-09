@@ -1,14 +1,34 @@
-# Users
+# Customers
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| email           | string     | not null     |
+| customer_name   | string     | not null     |
+| hashed_password | string     | not null     |
+* customer_name : Unique : true
+* email : Unique : true 
+
+# Users (Restaurant Owners/Managers)
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | email           | string     | not null     |
 | username        | string     | not null     |
-| hashedPassword  | string     | not null     |
+| hashed_password | string     | not null     |
 * username : Unique : true
 * email : Unique : true 
 
-# Lodgings
+# Rewards
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| customer_id     | string     | not null     |
+| restaurant_id   | string     | not null     |
+| reward_amount   | integer    | not null     |
+* customer_id references Customers
+* restaurant_id references Restaurants
+
+# Restaurants
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
@@ -16,11 +36,8 @@
 |   addressId  |            integer            |  not null,FK |
 |    userId    |            integer            |  not null,FK |
 |  description |             text              |   not null   |
-|    price     |            decimal            |   not null   |
-|  categoryId  |            integer            |  not null,FK |
-|  breakfast   |            boolean            |   not null   |
-|     pool     |            boolean            |   not null   |
-|     wifi     |            boolean            |   not null   |
+|  price_range |            integer            |   not null   |
+|  cuisine_id  |            integer            |  not null,FK |
 * addressId references Addresses
 * userId references Users
 * categoryId references Categories
@@ -36,18 +53,19 @@
 |  postalCode  |            integer            |   not null   |
 |    country   |            string             |   not null   |
 
-# Bookings
+# Reservations
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-|    userId    |            integer            |  not null,FK |
-|   lodgingId  |            integer            |  not null,FK |
-|   dateStart  |            integer            |  not null    |
-|    dateEnd   |            integer            |  not null    |
+| customer_id  |            integer            |  not null,FK |
+| restaurant_id|            integer            |  not null,FK |
+|  date_start  |            integer            |  not null    |
+|  time_start  |            integer            |  not null    |
+|  share_table |            boolean            |  not null    |
 * userId references Users
 * lodgingId references Lodgings
 
-# Categories
+# Cuisines
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
@@ -58,16 +76,24 @@
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
 |    imgUrl    |             text              |  not null    |
-|   lodgingId  |            integer            |  not null,FK |
-* lodgingId references Lodgings
+|restaurant_id |            integer            |  not null,FK |
+* restaurant_id references Restaurants
 
-# Reviews
+# Restaurant Reviews
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-|    userId    |            integer            |  not null.FK |
-|   lodgingId  |            integer            |  not null.FK |
+| customer_id  |            integer            |  not null.FK |
+|restaurant_id |            integer            |  not null.FK |
 |    rating    |            integer            |  not null    |
 |   comment    |            string             |  not null    |
-* userId references Users
-* lodgingId references Lodgings
+* customer_id references Customers
+* restaurant_id references Restaurants
+
+# Experience Reviews
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+| customer_id  |            integer            |  not null.FK |
+|   comment    |            string             |  not null    |
+* customer_id references Customers
