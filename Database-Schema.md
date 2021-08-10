@@ -1,4 +1,4 @@
-![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/db-diagram-tabletalk.png)
+![https://github.com/TheGuilbotine/TableTalk/blob/main/db-tabletalk.png](DB Schema)
 
 # Customers
 |   Column Name   | Data Type  |   Details    |
