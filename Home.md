@@ -3,8 +3,7 @@ A loose clone of OpenTable with a social media spin.
 
 ## [Technologies](https://github.com/TheGuilbotine/TableTalk/wiki/Technologies)
 
-## MVP Feature List
-
+## [MVP Feature List](https://github.com/TheGuilbotine/TableTalk/wiki/MVPs)
 
 ## [Database Schema](https://github.com/TheGuilbotine/TableTalk/wiki/Database-Schema)
 
