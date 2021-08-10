@@ -1,3 +1,5 @@
+![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/db-diagram-tabletalk.png)
+
 # Customers
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
