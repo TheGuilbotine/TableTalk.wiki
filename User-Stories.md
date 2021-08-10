@@ -136,3 +136,14 @@
 * As a logged in customer, I want to be able to delete my review.
   * When I'm on the `/restaurants/:id` page:
     * I can click "Delete" to permanently delete a review I have created upon confirmation.
+
+
+### Experience Reviews (BONUS)
+
+
+### Creating Reviews
+
+* As a logged in customer, I want to be able to write a review about my experience using TableTalk.
+  * When I'm on the `/customers/:id` page:
+    * I can add my rating and a comment for my experience using TableTalk.
+
