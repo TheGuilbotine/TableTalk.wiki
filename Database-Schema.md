@@ -5,7 +5,11 @@
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | email           | string     | not null     |
-| customer_name   | string     | not null     |
+| first_name      | string     | not null     |
+| last_name       | string     | not null     |
+| birthdate       | integer    | not null     |
+| img_url         | text       | nullable     |
+| gender          | string     | not null     |
 | hashed_password | string     | not null     |
 * customer_name : Unique : true
 * email : Unique : true 
@@ -15,7 +19,8 @@
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | email           | string     | not null     |
-| username        | string     | not null     |
+| first_name      | string     | not null     |
+| last_name       | string     | not null     |
 | hashed_password | string     | not null     |
 * username : Unique : true
 * email : Unique : true 
@@ -49,21 +54,22 @@
 |:--------------:|:-----------------------------:|:------------:|
 |       id       |            integer            |  not null,PK |
 |address_line_one|            string             |   not null   |
-|address_line_two|            string             |              |
+|address_line_two|            string             |   nullable   |
 |      city      |            string             |   not null   |
 |      state     |            string             |   not null   |
 |   postal_code  |            integer            |   not null   | // TODO String? Canada and I'm sure other countries use letters as well.
 |     country    |            string             |   not null   |
 
 # Reservations
-| Column Name  |           Data Type           |    Details   |
-|:------------:|:-----------------------------:|:------------:|
-|      id      |            integer            |  not null,PK |
-| customer_id  |            integer            |  not null,FK |
-| restaurant_id|            integer            |  not null,FK |
-|  date_start  |            integer            |  not null    |
-|  time_start  |            integer            |  not null    |
-|  share_table |            boolean            |  not null    |
+| Column Name       |           Data Type           |    Details   |
+|:-----------------:|:-----------------------------:|:------------:|
+|      id           |            integer            |  not null,PK |
+| customer_id       |            integer            |  not null,FK |
+| restaurant_id     |            integer            |  not null,FK |
+| number_of_guests  |            integer            |  not null    |
+|  date_start       |            integer            |  not null    |
+|  time_start       |            integer            |  not null    |
+|  share_table      |            boolean            |  not null    |
 * customer_id references Customers
 * restaurant_id references Restaurants
 
