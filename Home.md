@@ -12,7 +12,7 @@ A loose clone of OpenTable with a social media spin.
 
 ## [Database Schema](https://github.com/TheGuilbotine/TableTalk/wiki/Database-Schema)
 
-## User Stories
+## [User Stories](https://github.com/TheGuilbotine/TableTalk/wiki/User-Stories)
 ADD LINK HERE
 
 ## API Documentation
