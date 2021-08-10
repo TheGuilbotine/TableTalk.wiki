@@ -1,5 +1,5 @@
 Minimal Viable Product Feature List
-__Users__ will refer to Restaurant(Business) Owners/Managers and Customers if not specified
+ * __Users__ will refer to Restaurant(Business) Owners/Managers and Customers if not specified
 ## Create User, Guest Demo Login, Account 
 1. **Users** can: 
     * sign up, sign in, and logout.
