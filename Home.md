@@ -1,5 +1,5 @@
 <p align='center'>
-  <img src='https://i.imgur.com/knC18NV.png' width='500px' >
+  <img src='https://i.imgur.com/knC18NV.png' width='400px' >
 </p>
 
 
