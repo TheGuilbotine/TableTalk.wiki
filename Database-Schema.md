@@ -22,8 +22,8 @@
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| customer_id     | string     | not null     |
-| restaurant_id   | string     | not null     |
+| customer_id     | integer    | not null     |
+| restaurant_id   | integer    | not null     |
 | reward_amount   | integer    | not null     |
 * customer_id references Customers
 * restaurant_id references Restaurants
@@ -33,9 +33,9 @@
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
 |     name     |            string             |   not null   |
-|   addressId  |            integer            |  not null,FK |
-|    userId    |            integer            |  not null,FK |
-|  description |             text              |   not null   |
+|  address_id  |            integer            |  not null,FK |
+|   user_id    |            integer            |  not null,FK |
+|  description |            text               |   not null   |
 |  price_range |            integer            |   not null   |
 |  cuisine_id  |            integer            |  not null,FK |
 * address_id references Addresses
@@ -43,15 +43,15 @@
 * cuisine_id references Cuisines
 
 # Addresses
-| Column Name  |           Data Type           |    Details   |
-|:------------:|:-----------------------------:|:------------:|
-|      id      |            integer            |  not null,PK |
-|addressLineOne|            string             |   not null   |
-|addressLineTwo|            string             |              |
-|    city      |            string             |   not null   |
-|    state     |            string             |   not null   |
-|  postalCode  |            integer            |   not null   |
-|    country   |            string             |   not null   |
+| Column Name    |           Data Type           |    Details   |
+|:--------------:|:-----------------------------:|:------------:|
+|       id       |            integer            |  not null,PK |
+|address_line_one|            string             |   not null   |
+|address_line_two|            string             |              |
+|      city      |            string             |   not null   |
+|      state     |            string             |   not null   |
+|   postal_code  |            integer            |   not null   | // TODO String? Canada and I'm sure other countries use letters as well.
+|     country    |            string             |   not null   |
 
 # Reservations
 | Column Name  |           Data Type           |    Details   |
@@ -62,8 +62,8 @@
 |  date_start  |            integer            |  not null    |
 |  time_start  |            integer            |  not null    |
 |  share_table |            boolean            |  not null    |
-* userId references Users
-* lodgingId references Lodgings
+* customer_id references Customers
+* restaurant_id references Restaurants
 
 # Cuisines
 | Column Name  |           Data Type           |    Details   |
@@ -75,7 +75,7 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-|    imgUrl    |             text              |  not null    |
+|    img_url   |             text              |  not null    |
 |restaurant_id |            integer            |  not null,FK |
 * restaurant_id references Restaurants
 
