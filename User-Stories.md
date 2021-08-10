@@ -27,7 +27,7 @@
 
 ### Customer Log in/User(Business) Log in
 
-* As a registered and unauthorized customer, I want to be able to log in to the website via a log-in form.
+* As a registered and unauthorized user/customer, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the lob-up form.
@@ -45,9 +45,31 @@
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
+### Viewing Restaurants as User
+
+* As a logged in user, I want to be able to view my restaurants on my profile.
+  * When I'm on the `/users/:id` page:
+    * I can view my active restaurants and their reservations.
+      * So that I can manage and/or create new restaurants.
+
+
+### Updating Restaurant
+
+* As a logged in user, I want to be able to edit my restaurant's information.
+  * When I'm on the `/users/:id` page:
+    * I can click "Edit" to make permanent changes to my restaurant's information.
+
+
+### Deleting Restaurant
+
+* As a logged in user, I want to be able to delete a restaurant.
+  * When I'm on the `/users/:id` page:
+    * I can click "Delete" to permanently delete a restaurant upon confirmation.
+
+
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in user/customer, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to the homepage.
       * So that I can easily log out to keep my information secure.
@@ -65,7 +87,7 @@
 
 ### Viewing Reservation
 
-* As a logged in _or_ logged out user, I want to be able to view my open and past reservations on my profile.
+* As a logged in customer, I want to be able to view my open and past reservations on my profile.
   * When I'm on the `/customers/:id` page:
     * I can view my past reservations and future reservations.
       * So that I can cancel or edit my future reservations.
@@ -73,13 +95,44 @@
 
 ### Updating Reservation
 
-* As a logged in user, I want to be able to edit my number of guests if necessary while viewing my reservation.
-  * When I'm on the `/customers/:id page:
+* As a logged in customer, I want to be able to edit my number of guests if necessary while viewing my reservation.
+  * When I'm on the `/customers/:id` page:
     * I can click "Edit" to make permanent changes to the number of guests to my reservation.
 
 
 ### Cancelling Reservation
 
-* As a logged in user, I want to be able to cancel my reservation.
-  * When I'm on the `/customers/:id page:
+* As a logged in customer, I want to be able to cancel my reservation.
+  * When I'm on the `/customers/:id` page:
     * I can click "Cancel" to permanently cancel a reservation I have created.
+
+
+## Reviews
+
+### Restaurant Reviews
+
+
+### Viewing Reviews
+
+* As a logged in or logged out customer, I want to be able to view restaurant reviews on the restaurant's page.
+
+
+### Creating Reviews
+
+* As a logged in customer, I want to be able to write a review about a restaurant.
+  * When I'm on the `/restaurants/:id` page:
+    * I can add my rating and a comment for the restaurant.
+
+
+### Updating Reviews
+
+* As a logged in customer, I want to be able to edit my rating and comment that I have written about a restaurant.
+  * When I'm on the `/restaurants/:id` page:
+    * I can click "Edit" to make permanent changes to my review.
+
+
+### Deleting Reviews
+
+* As a logged in customer, I want to be able to delete my review.
+  * When I'm on the `/restaurants/:id` page:
+    * I can click "Delete" to permanently delete a review I have created upon confirmation.
