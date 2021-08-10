@@ -32,9 +32,9 @@ Minimal Viable Product Feature List
     * add, edit, view, and delete a review of the restaurant
 2. **Logged out __Users__ or customers that have not completed their meal** may:
     * view previous reviews of the restaurant
-## Experience Reviews CRUD
+## Experience Reviews 
 1. **Logged in Customers** that have completed their experience can:
-    * add, edit, view, and delete a review of the experience
+    * add a review of the experience
 2. **Logged out __Users__** can:
     * view experiences associated with customers and restaurants
 ## Point System
