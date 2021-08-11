@@ -15,7 +15,5 @@ A loose clone of OpenTable with a social media spin.
 ## [User Stories](https://github.com/TheGuilbotine/TableTalk/wiki/User-Stories)
 
 
-## API Documentation
-ADD LINK HERE
-
+## [API Documentation](https://github.com/TheGuilbotine/TableTalk/wiki/API-Documentation)
 # Frontend Routes
