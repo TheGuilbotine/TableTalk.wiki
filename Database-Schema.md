@@ -13,7 +13,6 @@
 | hashed_password | string     | not null     |
 | created_at      | timestamp  | not null     |
 | updated_at      | timestamp  | not null     |
-* customer_name : Unique : true
 * email : Unique : true 
 
 # Users (Restaurant Owners / Managers)
