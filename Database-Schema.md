@@ -1,4 +1,4 @@
-![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/DB-Table-Talk.png)
+![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/The-Db.png)
 
 # Users
 |   Column Name   | Data Type  |   Details    |
@@ -118,7 +118,7 @@
 * customer_id references Customers
 * restaurant_id references Restaurants
 
-# Experience Reviews
+# User Experience Reviews
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
@@ -128,3 +128,14 @@
 | created_at   |            timestamp          | not null     |
 | updated_at   |            timestamp          | not null     |
 * user_id references Users
+
+# Business Experience Reviews
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+| business_id  |            integer            |  not null.FK |
+|   comment    |            string             |  not null    |
+|    photo     |            text               | nullable     |
+| created_at   |            timestamp          | not null     |
+| updated_at   |            timestamp          | not null     |
+* business_id references Businesses
