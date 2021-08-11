@@ -147,3 +147,37 @@
   * When I'm on the `/customers/:id` page:
     * I can add my rating and a comment for my experience using TableTalk.
 
+
+## Search
+
+### Restaurant Search
+
+* As a logged in or logged out user, I want to be able to search for restaurants.
+  * When I'm on the `/restaurants` page (or will it be on the `/homepage`?):
+    * I can search type in a search bar to find restaurants by name, cuisine, city, country, and price range.
+
+
+## Point System
+
+### Customer Points
+
+* As a logged in, active, and table sharing customer, I want to be able to accumulate points.
+  * When I'm on the `/users/:id` page:
+    * I will be able to see the points I have accumulated by sharing my table.
+    * These points will be redeemable at participating restaurants.
+
+
+## Favorites
+
+### Create Favorite Restaurants
+
+* As a logged in customer I want to be able to mark a restaurant as a Favorite.
+  * When I'm on the `/users/:id` page:
+    * I will be able to see my favorite restaurants.
+
+### Delete Favorite Restaurants
+
+* As a logged in customer I want to be able to unmark a restaurant as a Favorite.
+  * When I'm on the `/users/:id` page:
+    * I will be able to see that the favorite restaurant no longer exists.
+
