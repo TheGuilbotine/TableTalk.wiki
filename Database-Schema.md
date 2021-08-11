@@ -1,6 +1,6 @@
-![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/tabletalk-db.png)
+![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/DB-Table-Talk.png)
 
-# Customers
+# Users
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
@@ -15,29 +15,31 @@
 | updated_at      | timestamp  | not null     |
 * email : Unique : true 
 
-# Users (Restaurant Owners / Managers)
+# Businesses (Restaurant Owners / Managers)
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | email           | string     | not null     |
-| first_name      | string     | not null     |
-| last_name       | string     | not null     |
+| business_name   | string     | nullable     |
+| first_name      | string     | nullable     |
+| last_name       | string     | nullable     |
 | hashed_password | string     | not null     |
 | created_at      | timestamp  | not null     |
 | updated_at      | timestamp  | not null     |
-* username : Unique : true
+* business_name : Unique : true
+* phone_number : Unique : true
 * email : Unique : true 
 
 # Rewards
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| customer_id     | integer    | not null     |
+| user_id     | integer    | not null     |
 | restaurant_id   | integer    | not null     |
 | reward_amount   | integer    | not null     |
 | created_at      | timestamp  | not null     |
 | updated_at      | timestamp  | not null     |
-* customer_id references Customers
+* user_id references Users
 * restaurant_id references Restaurants
 
 # Restaurants
@@ -45,15 +47,16 @@
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
 |     name     |            string             |   not null   |
+| phone_number |            string             | not null     |
 |  address_id  |            integer            |  not null,FK |
-|   user_id    |            integer            |  not null,FK |
+| business_id  |            integer            |  not null,FK |
 |  description |            text               |   not null   |
 |  price_range |            integer            |   not null   |
 |  cuisine_id  |            integer            |  not null,FK |
 | created_at   |            timestamp          | not null     |
 | updated_at   |            timestamp          | not null     |
 * address_id references Addresses
-* user_id references Users
+* business_id references Businesses
 * cuisine_id references Cuisines
 
 # Addresses
@@ -64,7 +67,7 @@
 |address_line_two|            string             |   nullable   |
 |      city      |            string             |   not null   |
 |      state     |            string             |   not null   |
-|   postal_code  |            integer            |   not null   | // TODO String? Canada and I'm sure other countries use letters as well.
+|   postal_code  |            integer            |   not null   | // TODO String? Canada, and I'm sure other countries use letters as well.
 |     country    |            string             |   not null   |
 | created_at     |            timestamp          | not null     |
 | updated_at     |            timestamp          | not null     |
@@ -73,7 +76,7 @@
 | Column Name       |           Data Type           |    Details   |
 |:-----------------:|:-----------------------------:|:------------:|
 |      id           |            integer            |  not null,PK |
-| customer_id       |            integer            |  not null,FK |
+| user_id       |            integer            |  not null,FK |
 | restaurant_id     |            integer            |  not null,FK |
 | number_of_guests  |            integer            |  not null    |
 |  date_start       |            integer            |  not null    |
@@ -81,7 +84,7 @@
 |  share_table      |            boolean            |  not null    |
 | created_at        |            timestamp          | not null     |
 | updated_at        |            timestamp          | not null     |
-* customer_id references Customers
+* user_id references Users
 * restaurant_id references Restaurants
 
 # Cuisines
@@ -119,9 +122,9 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-| customer_id  |            integer            |  not null.FK |
+|   user_id    |            integer            |  not null.FK |
 |   comment    |            string             |  not null    |
 |    photo     |            text               | nullable     |
 | created_at   |            timestamp          | not null     |
 | updated_at   |            timestamp          | not null     |
-* customer_id references Customers
+* user_id references Users
