@@ -15,8 +15,8 @@
 
 ### Business Sign Up
 
-* As an unregistered and unauthorized business, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/business/sign-up` page:
+* As an unregistered and unauthorized business, I want to be able to sign up for the website via a signup form.
+  * When I'm on the `/business/signup` page:
     * I would like to be able to enter either my first name and last name or business name, email, preferred password, restaurant name, restaurant address, restaurant phone number, restaurant cuisine(type), restaurant price range, and restaurant description on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -39,8 +39,8 @@
 ### Business Log in
 
 * As a registered and unauthorized business, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/business page:
-    * I would like to be able to enter my email and password on a clearly laid out form in a modal
+  * When I'm on the `/business` page:
+    * I would like to be able to enter my email and password on a clearly laid out form in a modal.
     * I would like the website to log me in upon successful completion of the login form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
@@ -107,14 +107,14 @@
 ### Updating Reservation
 
 * As a logged-in user, I want to be able to edit my number of guests if necessary while viewing my reservation.
-  * When I'm on the `/customers/:id` page:
+  * When I'm on the `/users/:id` page:
     * I can click "Edit" to make permanent changes to the number of guests to my reservation.
 
 
 ### Cancelling Reservation
 
 * As a logged-in user, I want to be able to cancel my reservation.
-  * When I'm on the `/customers/:id` page:
+  * When I'm on the `/users/:id` page:
     * I can click "Cancel" to permanently cancel a reservation I have created.
 
 
@@ -137,42 +137,46 @@
 
 ### Updating Reviews
 
-* As a logged in customer, I want to be able to edit my rating and comment that I have written about a restaurant.
+* As a logged-in user, I want to be able to edit my rating and comment that I have written about a restaurant.
   * When I'm on the `/restaurants/:id` page:
     * I can click "Edit" to make permanent changes to my review.
 
 
 ### Deleting Reviews
 
-* As a logged in customer, I want to be able to delete my review.
+* As a logged-in user, I want to be able to delete my review.
   * When I'm on the `/restaurants/:id` page:
     * I can click "Delete" to permanently delete a review I have created upon confirmation.
 
 
-### Experience Reviews (BONUS)
+### TableTalk Experience Reviews (BONUS)
 
 
 ### Creating Reviews
 
-* As a logged in customer, I want to be able to write a review about my experience using TableTalk.
+* As a logged-in user, I want to be able to write a review about my experience using TableTalk.
   * When I'm on the `/customers/:id` page:
-    * I can add my rating and a comment for my experience using TableTalk.
+    * I can add a comment for my experience using TableTalk.
+
+* As a logged-in business, I want to be able to write a review about my experience using TableTalk.
+  * When I'm on the `/business/:id` page:
+    * I can add a comment for my experience using TableTalk.
 
 
 ## Search
 
 ### Restaurant Search
 
-* As a logged in or logged out user, I want to be able to search for restaurants.
+* As a logged-in or logged-out user, I want to be able to search for restaurants.
   * When I'm on the `/restaurants` page (or will it be on the `/homepage`?):
     * I can search type in a search bar to find restaurants by name, cuisine, city, country, and price range.
 
 
 ## Point System
 
-### Customer Points
+### User Points
 
-* As a logged in, active, and table sharing customer, I want to be able to accumulate points.
+* As a logged-in, active, and table-sharing user, I want to be able to accumulate points.
   * When I'm on the `/users/:id` page:
     * I will be able to see the points I have accumulated by sharing my table.
     * These points will be redeemable at participating restaurants.
@@ -182,13 +186,13 @@
 
 ### Create Favorite Restaurants
 
-* As a logged in customer I want to be able to mark a restaurant as a Favorite.
+* As a logged-in user I want to be able to mark a restaurant as a Favorite.
   * When I'm on the `/users/:id` page:
     * I will be able to see my favorite restaurants.
 
 ### Delete Favorite Restaurants
 
-* As a logged in customer I want to be able to unmark a restaurant as a Favorite.
+* As a logged-in user I want to be able to unmark a restaurant as a Favorite.
   * When I'm on the `/users/:id` page:
     * I will be able to see that the favorite restaurant no longer exists.
 
