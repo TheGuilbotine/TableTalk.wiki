@@ -11,6 +11,8 @@
 | img_url         | text       | nullable     |
 | gender          | string     | not null     |
 | hashed_password | string     | not null     |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
 * customer_name : Unique : true
 * email : Unique : true 
 
@@ -22,6 +24,8 @@
 | first_name      | string     | not null     |
 | last_name       | string     | not null     |
 | hashed_password | string     | not null     |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
 * username : Unique : true
 * email : Unique : true 
 
@@ -32,6 +36,8 @@
 | customer_id     | integer    | not null     |
 | restaurant_id   | integer    | not null     |
 | reward_amount   | integer    | not null     |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
 * customer_id references Customers
 * restaurant_id references Restaurants
 
@@ -45,6 +51,8 @@
 |  description |            text               |   not null   |
 |  price_range |            integer            |   not null   |
 |  cuisine_id  |            integer            |  not null,FK |
+| created_at   |            timestamp          | not null     |
+| updated_at   |            timestamp          | not null     |
 * address_id references Addresses
 * user_id references Users
 * cuisine_id references Cuisines
@@ -59,6 +67,8 @@
 |      state     |            string             |   not null   |
 |   postal_code  |            integer            |   not null   | // TODO String? Canada and I'm sure other countries use letters as well.
 |     country    |            string             |   not null   |
+| created_at     |            timestamp          | not null     |
+| updated_at     |            timestamp          | not null     |
 
 # Reservations
 | Column Name       |           Data Type           |    Details   |
@@ -70,6 +80,8 @@
 |  date_start       |            integer            |  not null    |
 |  time_start       |            integer            |  not null    |
 |  share_table      |            boolean            |  not null    |
+| created_at        |            timestamp          | not null     |
+| updated_at        |            timestamp          | not null     |
 * customer_id references Customers
 * restaurant_id references Restaurants
 
@@ -78,6 +90,8 @@
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
 |     type     |            string             |  not null    |
+| created_at   |            timestamp          | not null     |
+| updated_at   |            timestamp          | not null     |
 
 # Images
 | Column Name  |           Data Type           |    Details   |
@@ -85,6 +99,8 @@
 |      id      |            integer            |  not null,PK |
 |    img_url   |             text              |  not null    |
 |restaurant_id |            integer            |  not null,FK |
+| created_at   |            timestamp          | not null     |
+| updated_at   |            timestamp          | not null     |
 * restaurant_id references Restaurants
 
 # Restaurant Reviews
@@ -95,6 +111,8 @@
 |restaurant_id |            integer            |  not null.FK |
 |    rating    |            integer            |  not null    |
 |   comment    |            string             |  not null    |
+| created_at   |            timestamp          | not null     |
+| updated_at   |            timestamp          | not null     |
 * customer_id references Customers
 * restaurant_id references Restaurants
 
@@ -104,4 +122,7 @@
 |      id      |            integer            |  not null,PK |
 | customer_id  |            integer            |  not null.FK |
 |   comment    |            string             |  not null    |
+|    photo     |            text               | nullable     |
+| created_at   |            timestamp          | not null     |
+| updated_at   |            timestamp          | not null     |
 * customer_id references Customers
