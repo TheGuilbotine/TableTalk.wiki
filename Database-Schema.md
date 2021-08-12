@@ -7,7 +7,7 @@
 | email           | string     | not null     |
 | first_name      | string     | not null     |
 | last_name       | string     | not null     |
-| birthdate       | integer    | not null     |
+| birth_date      | integer    | not null     |
 | img_url         | text       | nullable     |
 | gender          | string     | not null     |
 | hashed_password | string     | not null     |
