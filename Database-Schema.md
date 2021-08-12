@@ -1,4 +1,4 @@
-![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/The-Db.png)
+![DB Schema Diagram](https://github.com/TheGuilbotine/TableTalk/blob/main/TableTalk-DataBase.png)
 
 # Users
 |   Column Name   | Data Type  |   Details    |
@@ -50,7 +50,7 @@
 | phone_number |            string             | not null     |
 |  address_id  |            integer            |  not null,FK |
 | business_id  |            integer            |  not null,FK |
-|  description |            text               |   not null   |
+|  description |            text               |   nullable   |
 |  price_range |            integer            |   not null   |
 |  cuisine_id  |            integer            |  not null,FK |
 | created_at   |            timestamp          | not null     |
@@ -79,8 +79,8 @@
 | user_id       |            integer            |  not null,FK |
 | restaurant_id     |            integer            |  not null,FK |
 | number_of_guests  |            integer            |  not null    |
-|  date_start       |            integer            |  not null    |
-|  time_start       |            integer            |  not null    |
+|  date_start       |            date               |  not null    |
+|  time_start       |            time               |  not null    |
 |  share_table      |            boolean            |  not null    |
 | created_at        |            timestamp          | not null     |
 | updated_at        |            timestamp          | not null     |
