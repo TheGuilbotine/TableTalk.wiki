@@ -111,7 +111,7 @@
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
 | customer_id  |            integer            |  not null.FK |
-|restaurant_id |            integer            |  not null.FK |
+| user_id      |            integer            |  not null.FK |
 |    rating    |            integer            |  not null    |
 |   comment    |            string             |  not null    |
 | created_at   |            timestamp          | not null     |
