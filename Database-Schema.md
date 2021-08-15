@@ -110,7 +110,6 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-| customer_id  |            integer            |  not null.FK |
 | user_id      |            integer            |  not null.FK |
 |    rating    |            integer            |  not null    |
 |   comment    |            string             |  not null    |
