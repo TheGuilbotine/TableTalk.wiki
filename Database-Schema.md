@@ -114,8 +114,9 @@
 | user_id      |            integer            |  not null.FK |
 |    rating    |            integer            |  not null    |
 |   comment    |            string             |  not null    |
-| created_at   |            timestamp          | not null     |
-| updated_at   |            timestamp          | not null     |
+|   photo      |            text               |  not null    |
+| created_at   |            timestamp          |  not null    |
+| updated_at   |            timestamp          |  not null    |
 * customer_id references Customers
 * restaurant_id references Restaurants
 
