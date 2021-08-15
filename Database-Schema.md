@@ -101,6 +101,7 @@
 |      id      |            integer            |  not null,PK |
 |    img_url   |             text              |  not null    |
 |restaurant_id |            integer            |  not null,FK |
+|  userId      |            integer            | not null, FK |
 | created_at   |            timestamp          | not null     |
 | updated_at   |            timestamp          | not null     |
 * restaurant_id references Restaurants
